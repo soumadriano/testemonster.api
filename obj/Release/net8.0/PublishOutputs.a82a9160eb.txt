@@ -1,0 +1,12 @@
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Jaspion.api.exe
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\appsettings.Development.json
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\appsettings.json
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Jaspion.api.dll
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Jaspion.api.deps.json
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Jaspion.api.runtimeconfig.json
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Jaspion.api.pdb
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Microsoft.OpenApi.dll
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Adriano\Desktop\SENAC\Tobias\Jaspion.api\bin\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
